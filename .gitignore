@@ -1,0 +1,22 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Модели и большие файлы
+models/*
+!models/.gitkeep
+*.pt
+*.bin
+
+# Локальные данные
+data/samples/*.local.json
